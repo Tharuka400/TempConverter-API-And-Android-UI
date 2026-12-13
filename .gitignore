@@ -1,0 +1,12 @@
+﻿# C# / .NET build files
+bin/
+obj/
+.vs/
+
+# Android Studio / Gradle build files
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
