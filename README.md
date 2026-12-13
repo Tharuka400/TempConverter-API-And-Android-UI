@@ -30,3 +30,6 @@ A RESTful Web API that converts temperature values from Celsius to Fahrenheit (`
 
 ### 4. C# Web API Browser Response (`25°C` → `77°F`)
 ![C# API Browser Output](images/04-csharp-api-browser-output.png)
+
+### 5. Installed APK on Physical Android Device
+![Installed Mobile App Icon](images/05-mobile-app-installed.jpg)
